@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>How to Log Into Slack</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 700px; margin: 40px auto; line-height: 1.6; }
+
+  .step {
+    position: relative;          /* anchors the popup to this step */
+    padding: 12px 16px;
+    margin: 8px 0;
+    border-left: 4px solid #4A154B;
+    background: #f7f5f8;
+    cursor: help;
+  }
+  .step:hover, .step:focus { background: #efe8f1; outline: none; }
+
+  .step .shot {
+    display: none;               /* hidden until hover/tap */
+    position: absolute;
+    left: 100%;                  /* appears to the right of the step */
+    top: 0;
+    margin-left: 12px;
+    width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0,0,0,.25);
+    background: white;
+    z-index: 10;
+  }
+  .step:hover .shot,
+  .step:focus .shot { display: block; }
+
+  /* On narrow screens, show the screenshot below the step instead */
+  @media (max-width: 1100px) {
+    .step .shot { position: static; margin: 10px 0 0; width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Logging Into Slack</h1>
+<p>Hover over (or tap) any step to see a screenshot.</p>
+
+<div class="step" tabindex="0">
+  <strong>Step 1:</strong> Go to <b>millbraeracquetclub.slack.com</b> in your web browser.
+  <img class="shot" src="images/step1-url.png" alt="Browser address bar showing yourcompany.slack.com">
+</div>
+
+<div class="step" tabindex="0">
+  <strong>Step 2:</strong> If you already have a Slack account, enter your work email and click <b>Sign In With Email</b>.
+  Otherwise, click on <b>sign in with a password instead</b>.
+  <img class="shot" src="images/step2-email.png" alt="Slack sign-in page with the email field highlighted">
+</div>
+
+<div class="step" tabindex="0">
+  <strong>Step 3:</strong> Check your inbox for the 6-digit code and type it in.
+  <img class="shot" src="images/step3-code.png" alt="Slack confirmation code screen">
+</div>
+
+</body>
+</html>
