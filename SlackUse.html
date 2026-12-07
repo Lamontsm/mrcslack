@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>How to Use Slack</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 700px; margin: 40px auto; line-height: 1.6; }
+
+  .step {
+    position: relative;          /* anchors the popup to this step */
+    padding: 12px 16px;
+    margin: 8px 0;
+    border-left: 4px solid #4A154B;
+    background: #f7f5f8;
+    cursor: help;
+  }
+  .step:hover, .step:focus { background: #efe8f1; outline: none; }
+
+  .step .shot {
+    display: none;               /* hidden until hover/tap */
+    position: absolute;
+    left: 100%;                  /* appears to the right of the step */
+    top: 0;
+    margin-left: 12px;
+    width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0,0,0,.25);
+    background: white;
+    z-index: 10;
+  }
+  .step:hover .shot,
+  .step:focus .shot { display: block; }
+
+  /* On narrow screens, show the screenshot below the step instead */
+  @media (max-width: 1100px) {
+    .step .shot { position: static; margin: 10px 0 0; width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<h1>How to Use Slack</h1>
+<p>Hover over (or tap) any step to see a screenshot.</p>
+
+<div class="step" tabindex="0">
+  <strong>Sending a Message:</strong> Enter your message in the message box, then click on the arrow to send it. 
+   <img class="shot" src="images/sendMessage.png" alt="Sending message in Slack">
+</div>
+
+<div class="step" tabindex="0">
+  <strong>Finding Channels</strong> Find Channels (topics) to join by clicking on the three dots beside Channels. 
+  <img class="shot" src="images/findChannels.png" alt="Finding channels with 3 dots beside Channels">
+</div>
+
+<div class="step" tabindex="0">
+  <strong>Joining a Channel</strong> Hover over a channel you want to join, then click the Join button. 
+  <img class="shot" src="images/joinChannel.png" alt="Channels then joining button.">
+</div>
+
+<div class="step" tabindex="0">
+  <strong>Sending a Message to Channel or Person:</strong> Click on the message button, then select a Channel or Person. 
+  <img class="shot" src="images/messageSomeone.png" alt="Messages button.">
+</div>
+
+<div class="step" tabindex="0">
+  <strong>Change Preferences:</strong> You may want to modify your alerts time, or frequency. Or change how Slack appears. Click on the down arrow beside Millbrae Racquest Club, then choose Preferences.
+  <img class="shot" src="images/preferences.png" alt="Slack preferences selection.">
+</div>
+
+</body>
+</html>
